@@ -1,27 +1,23 @@
 # MovieBox v4.0.05.1217.02 Premium
 
-Decompiled source archive and reverse-engineering analysis workspace for **MovieBox** (`com.community.oneroom`).
+Decompiled APK Repository exported from APK Inspector Studio (REA).
 
-## App Metadata
+## Package Information
 - **Package Name:** `com.community.oneroom`
 - **Version Name:** `4.0.05.1217.02`
 - **Version Code:** `50020134`
 - **Min SDK:** 23
 - **Target SDK:** 35
-- **Container Hash (SHA-256):** `5802108f97ac5188f601f32a03322f39c49f35e7b79ed2776dac70e537cd4d1a`
+- **Container Type:** APK (`MovieBox v4.0.05.1217.02 Premium.apk`)
+- **SHA-256 Hash:** `5802108f97ac5188f601f32a03322f39c49f35e7b79ed2776dac70e537cd4d1a`
 
-## Architecture & Components
-- **Main Launcher Activity:** `com.transsion.subroom.activity.SplashActivity`
-- **Main Activity:** `com.transsion.subroom.activity.MainActivity`
-- **DeepLink Handler:** `com.transsion.subroom.deeplink.DeepLinkHandler`
-- **Mini-App / Cloud SDK:** `com.cloud.tmc.miniapp`
-- **Rewards Center:** `com.transsion.rewardscenter.ui.RewardsCenterActivity`
-- **Hotfix / Patch Framework:** Tencent Tinker (`cg.c`)
-
-## Security Posture Summary
-- **Cleartext Traffic:** Enabled (`usesCleartextTraffic="true"`)
-- **Permissions:** 56 permissions declared (including location, storage, media, ad ID, package installation).
-- **Exported Components:** 34 components explicitly exported.
-
----
-*Exported and archived via REA (APK Inspector Studio)*
+## Extraction & Decompilation Stats
+- **Total Entries:** 6,247
+- **DEX Files:** 8
+- **Resources:** 5,947
+- **Assets:** 51
+- **Native Libraries (.so):** 61
+- **Decoded Activities:** 274
+- **Decoded Services:** 38
+- **Decoded Receivers:** 19
+- **Decoded Providers:** 13
